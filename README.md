@@ -8,7 +8,6 @@
 
 <h3 align="center">GitHub Stats</h3>
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Maximal1337&show_icons=true&include_all_commits=true&hide_border=true&rank_icon=github&theme=dark" alt="GitHub stats" />
   <img height="170" src="https://streak-stats.demolab.com?user=Maximal1337&hide_border=true&theme=dark" alt="GitHub streak" />
 </p>
 
