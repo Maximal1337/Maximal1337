@@ -10,7 +10,7 @@
 
 ### `$ cat about.md`
 
-Software engineer with 2+ years of production experience and a final-year Computer Science student at Ruppin Academic Center. I build backend services and the infrastructure they run on, and make them faster and more reliable.
+Software engineer with 2+ years of commercial experience and a final-year Computer Science student at Ruppin Academic Center. I build backend services and the infrastructure they run on, and make them faster and more reliable.
 
 ### `$ ls ~/stack`
 
