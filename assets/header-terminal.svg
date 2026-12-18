@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 234" width="1000" height="234" role="img" aria-label="$ whoami: Maxim Zutler, Software Engineer">
+  <defs>
+    <filter id="halo" x="-10%" y="-25%" width="120%" height="150%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <filter id="phosphor" x="-5%" y="-30%" width="110%" height="160%">
+      <feGaussianBlur stdDeviation="1.4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="win"><rect width="980" height="214" rx="12"/></clipPath>
+    <clipPath id="t1"><rect x="52" y="56" height="28" width="0">
+      <animate attributeName="width" values="0;11;22;33;44;55;70" calcMode="discrete" dur="0.6s" begin="0.5s" fill="freeze"/>
+    </rect></clipPath>
+    <clipPath id="t3"><rect x="52" y="136" height="28" width="0">
+      <animate attributeName="width" values="0;11;22;33;44;55;66;77;88;99;110;121;132;143;154;180" calcMode="discrete" dur="0.9s" begin="1.9s" fill="freeze"/>
+    </rect></clipPath>
+    <clipPath id="f1"><rect x="30" y="168" height="30" width="0">
+      <animate attributeName="width" values="0;0;480;480;0;0" keyTimes="0;0;0.156;0.289;0.333;1" dur="9s" begin="3.1s" repeatCount="indefinite"/>
+    </rect></clipPath>
+    <clipPath id="f2"><rect x="30" y="168" height="30" width="0">
+      <animate attributeName="width" values="0;0;480;480;0;0" keyTimes="0;0.333;0.489;0.622;0.667;1" dur="9s" begin="3.1s" repeatCount="indefinite"/>
+    </rect></clipPath>
+    <clipPath id="f3"><rect x="30" y="168" height="30" width="0">
+      <animate attributeName="width" values="0;0;480;480;0;0" keyTimes="0;0.667;0.822;0.956;1;1" dur="9s" begin="3.1s" repeatCount="indefinite"/>
+    </rect></clipPath>
+    <style>
+      .mono{font:400 18px Consolas,'SF Mono',Menlo,'DejaVu Sans Mono',monospace}
+      .ps{fill:#3fb950}
+      .cmd{fill:#e6edf3}
+      .out{fill:#58a6ff}
+      .big{font:700 30px 'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif;fill:#e6edf3}
+      .dim{font:400 20px 'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif;fill:#8b949e}
+      .title{font:400 13px Consolas,'SF Mono',Menlo,'DejaVu Sans Mono',monospace;fill:#8b949e}
+    </style>
+  </defs>
+
+  <g transform="translate(10,10)">
+    <rect width="980" height="214" rx="12" fill="none" stroke="#1f6feb" stroke-width="4" filter="url(#halo)">
+      <animate attributeName="stroke" values="#1f6feb;#3fb950;#1f6feb" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values=".45;1;.45" dur="3s" repeatCount="indefinite"/>
+    </rect>
+
+    <g clip-path="url(#win)">
+      <rect width="980" height="214" fill="#0d1117"/>
+      <rect width="980" height="36" fill="#161b22"/>
+      <rect y="36" width="980" height="1" fill="#30363d"/>
+    </g>
+    <rect x=".5" y=".5" width="979" height="213" rx="12" fill="none" stroke="#1f6feb" stroke-opacity=".7">
+      <animate attributeName="stroke" values="#1f6feb;#3fb950;#1f6feb" dur="6s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="24" cy="18" r="6" fill="#ff5f56"/>
+    <circle cx="44" cy="18" r="6" fill="#ffbd2e"/>
+    <circle cx="64" cy="18" r="6" fill="#27c93f"/>
+    <text class="title" x="490" y="23" text-anchor="middle">maxim@prod: ~</text>
+
+    <g filter="url(#phosphor)">
+      <text class="mono ps" x="32" y="76">$</text>
+      <text class="mono cmd" x="54" y="76" clip-path="url(#t1)">whoami</text>
+
+      <text x="32" y="116" opacity="0"><set attributeName="opacity" to="1" begin="1.3s" fill="freeze"/><tspan class="big">Maxim Zutler</tspan><tspan class="dim" dx="16">· Software Engineer</tspan></text>
+
+      <text class="mono ps" x="32" y="156" opacity="0"><set attributeName="opacity" to="1" begin="1.7s" fill="freeze"/>$</text>
+      <text class="mono cmd" x="54" y="156" clip-path="url(#t3)">cat focus.txt</text>
+
+      <text class="mono out" x="32" y="188" clip-path="url(#f1)">High-throughput backend services</text>
+      <text class="mono out" x="32" y="188" clip-path="url(#f2)">Cloud and Kubernetes infrastructure</text>
+      <text class="mono out" x="32" y="188" clip-path="url(#f3)">Making systems faster and more reliable</text>
+    </g>
+  </g>
+</svg>
