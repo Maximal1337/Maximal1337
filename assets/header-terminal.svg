@@ -62,8 +62,8 @@
       <text class="mono ps" x="32" y="156" opacity="0"><set attributeName="opacity" to="1" begin="1.7s" fill="freeze"/>$</text>
       <text class="mono cmd" x="54" y="156" clip-path="url(#t3)">cat focus.txt</text>
 
-      <text class="mono out" x="32" y="188" clip-path="url(#f1)">High-throughput backend services</text>
-      <text class="mono out" x="32" y="188" clip-path="url(#f2)">Cloud and Kubernetes infrastructure</text>
+      <text class="mono out" x="32" y="188" clip-path="url(#f1)">High-load backend services</text>
+      <text class="mono out" x="32" y="188" clip-path="url(#f2)">Cloud infrastructure</text>
       <text class="mono out" x="32" y="188" clip-path="url(#f3)">Making systems faster and more reliable</text>
     </g>
   </g>
